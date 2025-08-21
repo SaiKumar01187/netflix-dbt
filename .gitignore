@@ -1,4 +1,8 @@
-
+# DBT generated files
+logs/
 target/
 dbt_packages/
-logs/
+
+# Python virtual environment (even if outside the project)
+venv/
+.venv/
